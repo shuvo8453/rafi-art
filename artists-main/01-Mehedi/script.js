@@ -337,7 +337,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Keyboard Navigation
     document.addEventListener('keydown', (e) => {
-        if (!lightboxModal.classList.contains('active')) return;
+        if (!lightboxModal?.classList.contains('active')) return;
         if (e.key === 'Escape') closeLightbox();
         if (e.key === 'ArrowLeft' && lightboxPrev) lightboxPrev.click();
         if (e.key === 'ArrowRight' && lightboxNext) lightboxNext.click();

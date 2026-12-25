@@ -1,12 +1,16 @@
-SAIFUL ISLAM SHUVO - PROFESSIONAL ARTIST WEBSITE
+SAIFUL ISLAM SHUVO - MONSOON LIGHT
 
 Senior Visual Artist and PhD Researcher
 
-Upload all files inside this website directory to your hosting root, preserving the folder structure.
-index.html - artist portfolio, selected works, profile and studio information
+Upload the website directory to your hosting root, preserving its folder structure.
+index.html - Monsoon Light collection, statement, biography and professional record
 cv.html - full printable professional CV
-assets/docs/Saiful_Islam_Shuvo_Professional_Artist_Profile.pdf - 18-page dossier
-assets/images/ - supplied portrait and 10 digital artworks
+assets/docs/Saiful_Islam_Shuvo_Monsoon_Light_Gallery_Cover.pdf - 29-page portfolio
+assets/images/monsoon-light-* - cover photograph and 20 artworks extracted from the PDF
 
-Profile, artwork captions and CV entries come from the existing Saiful Islam Shuvo portfolio. Dates, locations and qualifications are included only where supplied. Studio: Dhaka, Bangladesh.
+The biography, statement, artwork titles, medium, dimensions, descriptions and professional
+record follow the supplied Monsoon Light PDF. Dates, locations and qualifications are
+included only where supplied. Older digital-art assets and dossiers are retained locally
+but are no longer linked by the website.
+
 The website uses local assets and requires no external libraries or fonts.
